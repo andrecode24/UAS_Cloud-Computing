@@ -1,0 +1,42 @@
+{
+  "source": "Dataset-Cloud/demo_set/images",
+  "images": 30,
+  "device": "NVIDIA GeForce RTX 3050 Laptop GPU",
+  "conf_threshold": 0.38,
+  "conf_reason": "peak of M2's F1 curve on the test set (mean F1 0.816 at conf 0.38)",
+  "imgsz": 960,
+  "iou_match": 0.5,
+  "M0_weights": "yolo26s.pt",
+  "M2_weights": "Dataset-Cloud/weights/E3_best.pt",
+  "timing": {
+    "M0": {
+      "preprocess": 5.55,
+      "inference": 29.85,
+      "postprocess": 4.0,
+      "model_total_ms": 39.4,
+      "wall_ms_per_image": 40.22,
+      "fps": 24.9
+    },
+    "M2": {
+      "preprocess": 5.56,
+      "inference": 28.35,
+      "postprocess": 3.72,
+      "model_total_ms": 37.63,
+      "wall_ms_per_image": 38.27,
+      "fps": 26.1
+    }
+  },
+  "M0_coco_detections": {
+    "motorcycle": 77,
+    "person": 97,
+    "chair": 5,
+    "cell phone": 1,
+    "potted plant": 17,
+    "backpack": 9,
+    "car": 19,
+    "truck": 3,
+    "bench": 7,
+    "handbag": 3,
+    "suitcase": 1
+  }
+}

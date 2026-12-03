@@ -1,0 +1,12 @@
+# Dependensi untuk seluruh skrip (Tahap 0-8).
+# PyTorch: untuk GPU NVIDIA pasang dulu sesuai petunjuk https://pytorch.org/get-started/locally/
+numpy
+matplotlib
+pandas
+pyyaml
+pillow
+# OpenCV 5.x tidak punya cv2.CascadeClassifier (dipakai tahap 3), jadi tetap di 4.x
+opencv-python<5
+torch
+torchvision
+ultralytics

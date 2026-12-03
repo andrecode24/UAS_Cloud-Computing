@@ -1,0 +1,111 @@
+IMG_9107_jpg.rf.0d8b35f604ae16fac92652cf3ffb9738.jpg: M0 7 det | M2 H 1 NH 2 | M2 correct 2 wrong 1 missed 2
+IMG_9108_jpg.rf.e88b2c40ddf1aaad298104f3de7d10e8.jpg: M0 6 det | M2 H 3 NH 3 | M2 correct 4 wrong 2 missed 0
+IMG_9109_jpg.rf.13d37fb76446f682578b66127eb100ad.jpg: M0 11 det | M2 H 4 NH 0 | M2 correct 4 wrong 0 missed 0
+IMG_9110_jpg.rf.1e635022bf103a6179e99b2c7255f6f7.jpg: M0 4 det | M2 H 1 NH 1 | M2 correct 2 wrong 0 missed 1
+IMG_9111_jpg.rf.642cf64e03379e2348f6a0540592a5ad.jpg: M0 5 det | M2 H 2 NH 0 | M2 correct 2 wrong 0 missed 0
+IMG_9112_jpg.rf.b130fd5d45530c02cb084bde77444170.jpg: M0 6 det | M2 H 1 NH 1 | M2 correct 2 wrong 0 missed 0
+IMG_9113_jpg.rf.de9ffc3468f1f73a21f6608b9ff66486.jpg: M0 14 det | M2 H 6 NH 2 | M2 correct 5 wrong 3 missed 2
+IMG_9114_jpg.rf.8f09406180e800d2e40ccdd7754bed72.jpg: M0 6 det | M2 H 1 NH 0 | M2 correct 1 wrong 0 missed 0
+IMG_9115_jpg.rf.599fa7e094d247abc7a297bf1c951dab.jpg: M0 9 det | M2 H 3 NH 1 | M2 correct 3 wrong 1 missed 2
+IMG_9116_jpg.rf.09522fb114a87669791e899129ee50da.jpg: M0 4 det | M2 H 2 NH 0 | M2 correct 1 wrong 1 missed 0
+IMG_9117_jpg.rf.c68c7baa1f62f75f1722839ba9c4621c.jpg: M0 9 det | M2 H 1 NH 1 | M2 correct 1 wrong 1 missed 1
+IMG_9118_jpg.rf.91cf94d0ffc4d5a576aaa1e384f8da4f.jpg: M0 16 det | M2 H 4 NH 2 | M2 correct 5 wrong 1 missed 1
+IMG_9119_jpg.rf.686eed3cee2816495b0bc2558fc6ab96.jpg: M0 9 det | M2 H 3 NH 1 | M2 correct 3 wrong 1 missed 0
+IMG_9120_jpg.rf.c11b4580b8e131f94af1fa2ca1110fdd.jpg: M0 8 det | M2 H 1 NH 1 | M2 correct 2 wrong 0 missed 1
+IMG_9121_jpg.rf.52672f488d510a99f024255464f7451c.jpg: M0 18 det | M2 H 7 NH 2 | M2 correct 8 wrong 1 missed 1
+IMG_9122_jpg.rf.de7233db178663c599451f2e7fab8bf4.jpg: M0 9 det | M2 H 3 NH 1 | M2 correct 4 wrong 0 missed 0
+IMG_9123_jpg.rf.4386cd918c4dc7fe20b7f57989b2fbc4.jpg: M0 5 det | M2 H 2 NH 0 | M2 correct 1 wrong 1 missed 1
+IMG_9124_jpg.rf.e4509a2a5fd35268d17c8de64861902e.jpg: M0 6 det | M2 H 2 NH 0 | M2 correct 1 wrong 1 missed 1
+IMG_9125_jpg.rf.49c592236aaa466277e308d17510ec02.jpg: M0 11 det | M2 H 3 NH 2 | M2 correct 4 wrong 1 missed 1
+IMG_9126_jpg.rf.a7f4f27f9f944daebac79c846397f9a1.jpg: M0 3 det | M2 H 2 NH 0 | M2 correct 1 wrong 1 missed 1
+IMG_9127_jpg.rf.55f490d37fe836cc93de50c00cb5f6b8.jpg: M0 6 det | M2 H 0 NH 1 | M2 correct 1 wrong 0 missed 1
+IMG_9128_jpg.rf.7793e9afc895ef07ff5b96387fbe8366.jpg: M0 10 det | M2 H 1 NH 0 | M2 correct 1 wrong 0 missed 0
+IMG_9129_jpg.rf.fcd75f0abbe09f6ecbac2152b1b244bc.jpg: M0 5 det | M2 H 2 NH 0 | M2 correct 2 wrong 0 missed 3
+IMG_9130_jpg.rf.ed00b212412d09a58f5b55900619e010.jpg: M0 8 det | M2 H 4 NH 0 | M2 correct 4 wrong 0 missed 0
+IMG_9131_jpg.rf.406c88150636767699265f25a750f49e.jpg: M0 8 det | M2 H 1 NH 1 | M2 correct 2 wrong 0 missed 0
+IMG_9132_jpg.rf.5bb353ee37cd8ccfd8c8fe037aaed591.jpg: M0 6 det | M2 H 3 NH 0 | M2 correct 2 wrong 1 missed 1
+IMG_9133_jpg.rf.3652816f83a3a7d4f0c79e5b4798752c.jpg: M0 7 det | M2 H 2 NH 0 | M2 correct 2 wrong 0 missed 0
+IMG_9134_jpg.rf.e9b58e29ad4797095b85a283418b472a.jpg: M0 9 det | M2 H 2 NH 3 | M2 correct 3 wrong 2 missed 1
+IMG_9135_jpg.rf.ef66de8df88571361563a2ca2fbf193c.jpg: M0 6 det | M2 H 0 NH 2 | M2 correct 2 wrong 0 missed 1
+IMG_9136_jpg.rf.4c801c479bc48ea8168c03227e4fb525.jpg: M0 8 det | M2 H 0 NH 4 | M2 correct 3 wrong 1 missed 2
+
+# Demo summary: demo_check
+
+- Images / frames: **30**  |  device: **NVIDIA GeForce RTX 3050 Laptop GPU**
+- Confidence threshold: **0.38** (peak of M2's F1 curve on the test set (mean F1 0.816 at conf 0.38))
+- Image size: 960  |  a detection counts as correct at IoU >= 0.5 with the right class
+
+## Speed (average per image)
+
+| model | preprocess ms | inference ms | postprocess ms | model total ms | wall-clock ms | FPS |
+|---|---|---|---|---|---|---|
+| M0 | 5.53 | 29.17 | 3.91 | 38.61 | 39.37 | 25.4 |
+| M2 | 5.42 | 27.55 | 3.63 | 36.6 | 37.22 | 26.9 |
+
+## Correct, wrong and missed detections
+
+Ground truth: 59 Helmet + 43 No-Helmet boxes.
+
+| model | class | correct (TP) | wrong (FP) | missed (FN) | precision | recall | F1 |
+|---|---|---|---|---|---|---|---|
+| M0 | Helmet | 0 | 0 | 59 | 0.0 | 0.0 | 0.0 |
+| M0 | No-Helmet | 0 | 0 | 43 | 0.0 | 0.0 | 0.0 |
+| M0 | all | 0 | 0 | 102 | 0.0 | 0.0 | 0.0 |
+| M2 | Helmet | 53 | 14 | 6 | 0.791 | 0.898 | 0.841 |
+| M2 | No-Helmet | 25 | 6 | 18 | 0.806 | 0.581 | 0.676 |
+| M2 | all | 78 | 20 | 24 | 0.796 | 0.765 | 0.78 |
+
+M2 Helmet/No-Helmet swaps (box in the right place, wrong class): 7
+M0 has no Helmet / No-Helmet class, so it misses every box by design.
+
+## What M0 detects instead (COCO classes)
+
+person 97, motorcycle 77, car 19, potted plant 17, backpack 9, bench 7, chair 5, truck 3, handbag 3, cell phone 1, suitcase 1
+
+## Test-set metrics from eval_test.py (conf 0.001, standard mAP evaluation)
+
+# Test-set evaluation (212 images, test_set_v4)
+
+conf=0.001, iou=0.7, batch=4. M0 = COCO yolo26s, has no Helmet/No-Helmet classes -> 0.
+
+| model | all_P | all_R | all_mAP50 | all_mAP50-95 | Helmet_P | Helmet_R | Helmet_mAP50 | Helmet_mAP50-95 | No-Helmet_P | No-Helmet_R | No-Helmet_mAP50 | No-Helmet_mAP50-95 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| M0 | 0.0000 | 0.0000 | 0.0000 | 0.0000 | 0.0000 | 0.0000 | 0.0000 | 0.0000 | 0.0000 | 0.0000 | 0.0000 | 0.0000 |
+| M1 | 0.7433 | 0.7051 | 0.7483 | 0.5078 | 0.7681 | 0.9045 | 0.9075 | 0.6717 | 0.7185 | 0.5056 | 0.5892 | 0.3439 |
+| M2 | 0.8580 | 0.7876 | 0.8370 | 0.5669 | 0.8401 | 0.9077 | 0.9172 | 0.6778 | 0.8759 | 0.6675 | 0.7568 | 0.4561 |
+| M2_seed1 | 0.8544 | 0.7800 | 0.8475 | 0.5734 | 0.8599 | 0.9114 | 0.9325 | 0.6987 | 0.8488 | 0.6486 | 0.7626 | 0.4481 |
+| M2-M1 (abs) | 0.1147 | 0.0825 | 0.0887 | 0.0592 | 0.0721 | 0.0031 | 0.0097 | 0.0061 | 0.1574 | 0.1618 | 0.1677 | 0.1122 |
+| M2-M1 (%) | 15.4351 | 11.6977 | 11.8490 | 11.6496 | 9.3811 | 0.3465 | 1.0669 | 0.9105 | 21.9068 | 32.0045 | 28.4569 | 32.6242 |
+| M2 mean±diff (seed0,seed1) | 0.8562±0.0018 | 0.7838±0.0038 | 0.8423±0.0053 | 0.5702±0.0032 | 0.8500±0.0099 | 0.9095±0.0018 | 0.9248±0.0076 | 0.6882±0.0104 | 0.8624±0.0135 | 0.6580±0.0094 | 0.7597±0.0029 | 0.4521±0.0040 |
+
+## Speed (NVIDIA GeForce RTX 3050 Laptop GPU, ms per image)
+
+| model | imgsz | pre | inference | post | total | FPS |
+|---|---|---|---|---|---|---|
+| M1 | 640 | 1.48 | 11.30 | 2.60 | 15.39 | 65.0 |
+| M2 | 960 | 5.86 | 19.54 | 2.78 | 28.17 | 35.5 |
+| M2_seed1 | 960 | 2.94 | 19.67 | 2.82 | 25.42 | 39.3 |
+
+## M0 detections over the test set (conf 0.25)
+
+{'person': 938, 'motorcycle': 654, 'car': 276, 'truck': 95, 'bottle': 50, 'backpack': 49, 'chair': 38, 'potted plant': 35, 'handbag': 32, 'bowl': 10, 'bench': 7, 'bicycle': 6, 'bus': 4, 'cell phone': 3, 'sports ball': 2, 'cup': 1, 'refrigerator': 1, 'sandwich': 1}
+
+## M2 error analysis (E3_best, conf=0.380 = max mean F1 0.816, IoU 0.5)
+
+- FN_missed_Helmet_large: 9
+- FN_missed_Helmet_medium(<96^2): 23
+- FN_missed_Helmet_small(<32^2): 7
+- FN_missed_No-Helmet_large: 35
+- FN_missed_No-Helmet_medium(<96^2): 63
+- FN_missed_No-Helmet_small(<32^2): 5
+- FN_swap_gt_Helmet: 3
+- FN_swap_gt_No-Helmet: 38
+- FP_background: 38
+- FP_duplicate: 4
+- FP_localization: 19
+- FP_swap_pred_Helmet: 48
+- FP_swap_pred_No-Helmet: 6
+- TP: 681
+
+
+Saved to demo_out\demo_check

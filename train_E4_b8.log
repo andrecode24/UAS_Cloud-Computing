@@ -1,0 +1,247 @@
+﻿Konfigurasi training: {'data': 'C:\\Users\\ranto\\Uni\\Semester 5\\Cloud Computing\\cv-yolo-tutorial\\cv-yolo-tutorial\\Dataset-Cloud\\dataset_uas_v2\\data.yaml', 'epochs': 100, 'imgsz': 960, 'batch': 8, 'patience': 30, 'workers': 2, 'seed': 0, 'project': 'runs_uas_local', 'name': 'E4_v2_s960_aug_seed0', 'device': 0, 'hsv_v': 0.6, 'degrees': 5.0, 'scale': 0.7, 'mixup': 0.1}
+
+[KDownloading https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26s.pt to 'yolo26s.pt': 0% ──────────── 39.9KB/19.5MB 95.3KB/s 0.1s<3:29
+[KDownloading https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26s.pt to 'yolo26s.pt': 4% ╸─────────── 897.5KB/19.5MB 8.2MB/s 0.2s<2.3s
+[KDownloading https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26s.pt to 'yolo26s.pt': 12% ━─────────── 2.4/19.5MB 12.0MB/s 0.4s<1.4s
+[KDownloading https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26s.pt to 'yolo26s.pt': 15% ━╸────────── 3.0/19.5MB 5.0MB/s 0.5s<3.3s
+[KDownloading https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26s.pt to 'yolo26s.pt': 18% ━━────────── 3.5/19.5MB 3.6MB/s 0.6s<4.4s
+[KDownloading https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26s.pt to 'yolo26s.pt': 22% ━━╸───────── 4.3/19.5MB 7.5MB/s 0.7s<2.0s
+[KDownloading https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26s.pt to 'yolo26s.pt': 23% ━━╸───────── 4.6/19.5MB 2.9MB/s 0.8s<5.1s
+[KDownloading https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26s.pt to 'yolo26s.pt': 25% ━━━───────── 5.0/19.5MB 3.6MB/s 0.9s<4.1s
+[KDownloading https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26s.pt to 'yolo26s.pt': 27% ━━━───────── 5.4/19.5MB 3.2MB/s 1.1s<4.4s
+[KDownloading https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26s.pt to 'yolo26s.pt': 30% ━━━╸──────── 5.9/19.5MB 4.4MB/s 1.2s<3.1s
+[KDownloading https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26s.pt to 'yolo26s.pt': 32% ━━━╸──────── 6.4/19.5MB 4.2MB/s 1.3s<3.2s
+[KDownloading https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26s.pt to 'yolo26s.pt': 35% ━━━━──────── 6.9/19.5MB 4.0MB/s 1.4s<3.2s
+[KDownloading https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26s.pt to 'yolo26s.pt': 38% ━━━━╸─────── 7.5/19.5MB 5.4MB/s 1.5s<2.2s
+[KDownloading https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26s.pt to 'yolo26s.pt': 40% ━━━━╸─────── 7.8/19.5MB 2.8MB/s 1.6s<4.2s
+[KDownloading https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26s.pt to 'yolo26s.pt': 42% ━━━━━─────── 8.3/19.5MB 3.9MB/s 1.8s<2.9s
+[KDownloading https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26s.pt to 'yolo26s.pt': 44% ━━━━━─────── 8.8/19.5MB 4.7MB/s 1.9s<2.3s
+[KDownloading https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26s.pt to 'yolo26s.pt': 47% ━━━━━╸────── 9.3/19.5MB 4.6MB/s 2.0s<2.2s
+[KDownloading https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26s.pt to 'yolo26s.pt': 49% ━━━━━╸────── 9.6/19.5MB 3.7MB/s 2.1s<2.6s
+[KDownloading https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26s.pt to 'yolo26s.pt': 51% ━━━━━━────── 10.1/19.5MB 4.0MB/s 2.2s<2.4s
+[KDownloading https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26s.pt to 'yolo26s.pt': 54% ━━━━━━────── 10.5/19.5MB 4.0MB/s 2.3s<2.3s
+[KDownloading https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26s.pt to 'yolo26s.pt': 55% ━━━━━━╸───── 10.9/19.5MB 3.7MB/s 2.4s<2.3s
+[KDownloading https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26s.pt to 'yolo26s.pt': 58% ━━━━━━╸───── 11.3/19.5MB 4.0MB/s 2.5s<2.1s
+[KDownloading https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26s.pt to 'yolo26s.pt': 60% ━━━━━━━───── 11.8/19.5MB 4.2MB/s 2.6s<1.8s
+[KDownloading https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26s.pt to 'yolo26s.pt': 62% ━━━━━━━───── 12.2/19.5MB 3.9MB/s 2.7s<1.9s
+[KDownloading https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26s.pt to 'yolo26s.pt': 64% ━━━━━━━╸──── 12.6/19.5MB 4.1MB/s 2.8s<1.7s
+[KDownloading https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26s.pt to 'yolo26s.pt': 66% ━━━━━━━━──── 13.0/19.5MB 4.2MB/s 2.9s<1.5s
+[KDownloading https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26s.pt to 'yolo26s.pt': 68% ━━━━━━━━──── 13.4/19.5MB 3.6MB/s 3.0s<1.7s
+[KDownloading https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26s.pt to 'yolo26s.pt': 70% ━━━━━━━━──── 13.8/19.5MB 3.9MB/s 3.1s<1.5s
+[KDownloading https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26s.pt to 'yolo26s.pt': 72% ━━━━━━━━╸─── 14.2/19.5MB 3.7MB/s 3.2s<1.4s
+[KDownloading https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26s.pt to 'yolo26s.pt': 74% ━━━━━━━━╸─── 14.6/19.5MB 4.0MB/s 3.3s<1.2s
+[KDownloading https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26s.pt to 'yolo26s.pt': 77% ━━━━━━━━━─── 15.0/19.5MB 4.2MB/s 3.4s<1.1s
+[KDownloading https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26s.pt to 'yolo26s.pt': 79% ━━━━━━━━━╸── 15.4/19.5MB 4.1MB/s 3.5s<1.0s
+[KDownloading https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26s.pt to 'yolo26s.pt': 81% ━━━━━━━━━╸── 15.8/19.5MB 3.8MB/s 3.6s<1.0s
+[KDownloading https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26s.pt to 'yolo26s.pt': 83% ━━━━━━━━━━── 16.3/19.5MB 4.1MB/s 3.8s<0.8s
+[KDownloading https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26s.pt to 'yolo26s.pt': 85% ━━━━━━━━━━── 16.7/19.5MB 4.3MB/s 3.9s<0.6s
+[KDownloading https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26s.pt to 'yolo26s.pt': 87% ━━━━━━━━━━╸─ 17.1/19.5MB 3.8MB/s 4.0s<0.6s
+[KDownloading https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26s.pt to 'yolo26s.pt': 89% ━━━━━━━━━━╸─ 17.5/19.5MB 3.7MB/s 4.1s<0.5s
+[KDownloading https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26s.pt to 'yolo26s.pt': 91% ━━━━━━━━━━━─ 17.9/19.5MB 4.0MB/s 4.2s<0.4s
+[KDownloading https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26s.pt to 'yolo26s.pt': 93% ━━━━━━━━━━━─ 18.3/19.5MB 3.8MB/s 4.3s<0.3s
+[KDownloading https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26s.pt to 'yolo26s.pt': 96% ━━━━━━━━━━━╸ 18.7/19.5MB 3.9MB/s 4.4s<0.2s
+[KDownloading https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26s.pt to 'yolo26s.pt': 98% ━━━━━━━━━━━╸ 19.2/19.5MB 4.4MB/s 4.5s<0.1s
+[KDownloading https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26s.pt to 'yolo26s.pt': 100% ━━━━━━━━━━━━ 19.5MB 4.3MB/s 4.6s
+New https://pypi.org/project/ultralytics/8.4.225 available  Update with 'pip install -U ultralytics'
+Ultralytics 8.4.215  Python-3.12.5 torch-2.14.1+cu126 CUDA:0 (NVIDIA GeForce RTX 3050 Laptop GPU, 4096MiB)
+[34m[1mengine\trainer: [0magnostic_nms=False, amp=True, angle=1.0, augment=False, auto_augment=randaugment, batch=8, bgr=0.0, box=7.5, cache=False, cfg=None, channels_last=None, classes=None, close_mosaic=10, cls=0.5, cls_pw=0.0, cls_remap=True, compile=False, conf=None, copy_paste=0.0, copy_paste_mode=flip, cos_lr=False, cutmix=0.0, data=C:\Users\ranto\Uni\Semester 5\Cloud Computing\cv-yolo-tutorial\cv-yolo-tutorial\Dataset-Cloud\dataset_uas_v2\data.yaml, degrees=5.0, deterministic=True, device=0, dfl=1.5, dgrad=0.5, dis=6.0, distill_model=None, dlam=1.0, dlog=1.0, dnn=False, dropout=0.0, dynamic=False, embed=None, epochs=100, erasing=0.4, exist_ok=False, fliplr=0.5, flipud=0.0, format=torchscript, fraction=1.0, freeze=None, hsv_h=0.015, hsv_s=0.7, hsv_v=0.6, imgsz=960, iou=None, kobj=1.0, line_width=None, lr0=0.01, lrf=0.01, mask_ratio=4, max_det=300, mixup=0.1, mode=train, model=yolo26s.pt, momentum=0.937, mosaic=1.0, multi_scale=0.0, name=E4_v2_s960_aug_seed0, nbs=64, nms=None, opset=None, optimize=False, optimizer=auto, overlap_mask=True, patience=30, perspective=0.0, plots=True, pose=12.0, pretrained=True, profile=False, project=runs_uas_local, quantize=None, rect=False, resume=False, retina_masks=False, rle=1.0, save=True, save_conf=False, save_crop=False, save_dir=C:\Users\ranto\Uni\Semester 5\Cloud Computing\cv-yolo-tutorial\cv-yolo-tutorial\runs\detect\runs_uas_local\E4_v2_s960_aug_seed0, save_frames=False, save_json=False, save_period=-1, save_txt=False, scale=0.7, seed=0, shear=0.0, show=False, show_boxes=True, show_conf=True, show_labels=True, simplify=True, single_cls=False, source=None, split=val, stream_buffer=False, task=detect, tile=False, time=None, tracker=tracktrack.yaml, translate=0.1, val=True, verbose=True, vid_stride=1, visualize=False, warmup_bias_lr=0.1, warmup_epochs=3.0, warmup_momentum=0.8, weight_decay=0.0005, workers=2, workspace=None
+
+[KDownloading https://ultralytics.com/assets/Arial.ttf to 'C:\Users\ranto\AppData\Roaming\Ultralytics\Arial.ttf': 2% ──────────── 16.0/755.1KB 35.4KB/s 0.1s<20.9s
+[KDownloading https://ultralytics.com/assets/Arial.ttf to 'C:\Users\ranto\AppData\Roaming\Ultralytics\Arial.ttf': 16% ━━────────── 128.0/755.1KB 1.1MB/s 0.2s<0.6s
+[KDownloading https://ultralytics.com/assets/Arial.ttf to 'C:\Users\ranto\AppData\Roaming\Ultralytics\Arial.ttf': 100% ━━━━━━━━━━━━ 755.1KB 2.6MB/s 0.3s
+Overriding model.yaml nc=80 with nc=2
+
+                   from  n    params  module                                       arguments                     
+  0                  -1  1       928  ultralytics.nn.modules.conv.Conv             [3, 32, 3, 2]                 
+  1                  -1  1     18560  ultralytics.nn.modules.conv.Conv             [32, 64, 3, 2]                
+  2                  -1  1     26080  ultralytics.nn.modules.block.C3k2            [64, 128, 1, False, 0.25]     
+  3                  -1  1    147712  ultralytics.nn.modules.conv.Conv             [128, 128, 3, 2]              
+  4                  -1  1    103360  ultralytics.nn.modules.block.C3k2            [128, 256, 1, False, 0.25]    
+  5                  -1  1    590336  ultralytics.nn.modules.conv.Conv             [256, 256, 3, 2]              
+  6                  -1  1    346112  ultralytics.nn.modules.block.C3k2            [256, 256, 1, True]           
+  7                  -1  1   1180672  ultralytics.nn.modules.conv.Conv             [256, 512, 3, 2]              
+  8                  -1  1   1380352  ultralytics.nn.modules.block.C3k2            [512, 512, 1, True]           
+  9                  -1  1    656896  ultralytics.nn.modules.block.SPPF            [512, 512, 5, 3, True]        
+ 10                  -1  1    990976  ultralytics.nn.modules.block.C2PSA           [512, 512, 1]                 
+ 11                  -1  1         0  torch.nn.modules.upsampling.Upsample         [None, 2, 'nearest']          
+ 12             [-1, 6]  1         0  ultralytics.nn.modules.conv.Concat           [1]                           
+ 13                  -1  1    477184  ultralytics.nn.modules.block.C3k2            [768, 256, 1, True]           
+ 14                  -1  1         0  torch.nn.modules.upsampling.Upsample         [None, 2, 'nearest']          
+ 15             [-1, 4]  1         0  ultralytics.nn.modules.conv.Concat           [1]                           
+ 16                  -1  1    136192  ultralytics.nn.modules.block.C3k2            [512, 128, 1, True]           
+ 17                  -1  1    147712  ultralytics.nn.modules.conv.Conv             [128, 128, 3, 2]              
+ 18            [-1, 13]  1         0  ultralytics.nn.modules.conv.Concat           [1]                           
+ 19                  -1  1    378880  ultralytics.nn.modules.block.C3k2            [384, 256, 1, True]           
+ 20                  -1  1    590336  ultralytics.nn.modules.conv.Conv             [256, 256, 3, 2]              
+ 21            [-1, 10]  1         0  ultralytics.nn.modules.conv.Concat           [1]                           
+ 22                  -1  1   1843712  ultralytics.nn.modules.block.C3k2            [768, 512, 1, True, 0.5, True]
+ 23        [16, 19, 22]  1    933412  ultralytics.nn.modules.head.Detect           [2, 1, True, [128, 256, 512]] 
+YOLO26s summary: 260 layers, 9,949,412 parameters, 9,949,412 gradients, 22.7 GFLOPs
+
+Transferred 696/708 items from pretrained weights
+[34m[1mAMP: [0mrunning Automatic Mixed Precision (AMP) checks...
+[34m[1mAMP: [0mchecks passed 
+[34m[1mtrain: [0mFast image access  (ping: 0.2±0.1 ms, read: 526.4±271.8 MB/s, size: 595.1 KB)
+
+[K[34m[1mtrain: [0mScanning C:\Users\ranto\Uni\Semester 5\Cloud Computing\cv-yolo-tutorial\cv-yolo-tutorial\Dataset-Cloud\dataset_uas_v2\labels\train... 74 images, 0 backgrounds, 0 corrupt: 9% ━─────────── 74/797 218.1it/s 0.1s<3.3s
+[K[34m[1mtrain: [0mScanning C:\Users\ranto\Uni\Semester 5\Cloud Computing\cv-yolo-tutorial\cv-yolo-tutorial\Dataset-Cloud\dataset_uas_v2\labels\train... 163 images, 0 backgrounds, 0 corrupt: 20% ━━────────── 163/797 412.8it/s 0.2s<1.5s
+[K[34m[1mtrain: [0mScanning C:\Users\ranto\Uni\Semester 5\Cloud Computing\cv-yolo-tutorial\cv-yolo-tutorial\Dataset-Cloud\dataset_uas_v2\labels\train... 256 images, 0 backgrounds, 0 corrupt: 32% ━━━╸──────── 256/797 559.4it/s 0.3s<1.0s
+[K[34m[1mtrain: [0mScanning C:\Users\ranto\Uni\Semester 5\Cloud Computing\cv-yolo-tutorial\cv-yolo-tutorial\Dataset-Cloud\dataset_uas_v2\labels\train... 346 images, 0 backgrounds, 0 corrupt: 43% ━━━━━─────── 346/797 660.3it/s 0.4s<0.7s
+[K[34m[1mtrain: [0mScanning C:\Users\ranto\Uni\Semester 5\Cloud Computing\cv-yolo-tutorial\cv-yolo-tutorial\Dataset-Cloud\dataset_uas_v2\labels\train... 434 images, 0 backgrounds, 0 corrupt: 54% ━━━━━━╸───── 434/797 718.8it/s 0.5s<0.5s
+[K[34m[1mtrain: [0mScanning C:\Users\ranto\Uni\Semester 5\Cloud Computing\cv-yolo-tutorial\cv-yolo-tutorial\Dataset-Cloud\dataset_uas_v2\labels\train... 510 images, 0 backgrounds, 0 corrupt: 63% ━━━━━━━╸──── 510/797 726.4it/s 0.6s<0.4s
+[K[34m[1mtrain: [0mScanning C:\Users\ranto\Uni\Semester 5\Cloud Computing\cv-yolo-tutorial\cv-yolo-tutorial\Dataset-Cloud\dataset_uas_v2\labels\train... 590 images, 0 backgrounds, 0 corrupt: 74% ━━━━━━━━╸─── 590/797 746.4it/s 0.7s<0.3s
+[K[34m[1mtrain: [0mScanning C:\Users\ranto\Uni\Semester 5\Cloud Computing\cv-yolo-tutorial\cv-yolo-tutorial\Dataset-Cloud\dataset_uas_v2\labels\train... 675 images, 0 backgrounds, 0 corrupt: 84% ━━━━━━━━━━── 675/797 769.2it/s 0.8s<0.2s
+[K[34m[1mtrain: [0mScanning C:\Users\ranto\Uni\Semester 5\Cloud Computing\cv-yolo-tutorial\cv-yolo-tutorial\Dataset-Cloud\dataset_uas_v2\labels\train... 764 images, 0 backgrounds, 0 corrupt: 95% ━━━━━━━━━━━╸ 764/797 804.0it/s 0.9s<0.0s
+[K[34m[1mtrain: [0mScanning C:\Users\ranto\Uni\Semester 5\Cloud Computing\cv-yolo-tutorial\cv-yolo-tutorial\Dataset-Cloud\dataset_uas_v2\labels\train... 797 images, 0 backgrounds, 0 corrupt: 100% ━━━━━━━━━━━━ 797/797 837.3it/s 1.0s
+[34m[1mtrain: [0mNew cache created: C:\Users\ranto\Uni\Semester 5\Cloud Computing\cv-yolo-tutorial\cv-yolo-tutorial\Dataset-Cloud\dataset_uas_v2\labels\train.cache
+[34m[1mval: [0mFast image access  (ping: 0.4±0.0 ms, read: 442.2±218.6 MB/s, size: 606.0 KB)
+
+[K[34m[1mval: [0mScanning C:\Users\ranto\Uni\Semester 5\Cloud Computing\cv-yolo-tutorial\cv-yolo-tutorial\Dataset-Cloud\dataset_uas_v2\labels\val... 78 images, 0 backgrounds, 0 corrupt: 38% ━━━━╸─────── 78/202 233.9it/s 0.1s<0.5s
+[K[34m[1mval: [0mScanning C:\Users\ranto\Uni\Semester 5\Cloud Computing\cv-yolo-tutorial\cv-yolo-tutorial\Dataset-Cloud\dataset_uas_v2\labels\val... 161 images, 1 backgrounds, 0 corrupt: 79% ━━━━━━━━━╸── 161/202 410.4it/s 0.2s<0.1s
+[K[34m[1mval: [0mScanning C:\Users\ranto\Uni\Semester 5\Cloud Computing\cv-yolo-tutorial\cv-yolo-tutorial\Dataset-Cloud\dataset_uas_v2\labels\val... 202 images, 1 backgrounds, 0 corrupt: 100% ━━━━━━━━━━━━ 202/202 832.2it/s 0.2s
+[34m[1mval: [0mNew cache created: C:\Users\ranto\Uni\Semester 5\Cloud Computing\cv-yolo-tutorial\cv-yolo-tutorial\Dataset-Cloud\dataset_uas_v2\labels\val.cache
+[34m[1moptimizer:[0m 'optimizer=auto' found, ignoring 'lr0=0.01' and determining best 'optimizer' and 'lr0' automatically... 
+[34m[1moptimizer:[0m AdamW(lr=0.001667, momentum=0.9) with parameter groups 114 weight(decay=0.0), 126 weight(decay=0.0005), 126 bias(decay=0.0)
+Plotting labels to C:\Users\ranto\Uni\Semester 5\Cloud Computing\cv-yolo-tutorial\cv-yolo-tutorial\runs\detect\runs_uas_local\E4_v2_s960_aug_seed0\labels.jpg... 
+Using 797 train, 202 val images for fraction=1.0 at imgsz=960
+Using 2 dataloader workers
+Logging results to [1mC:\Users\ranto\Uni\Semester 5\Cloud Computing\cv-yolo-tutorial\cv-yolo-tutorial\runs\detect\runs_uas_local\E4_v2_s960_aug_seed0[0m
+Starting training for 100 epochs...
+Konfigurasi training: {'data': 'C:\\Users\\ranto\\Uni\\Semester 5\\Cloud Computing\\cv-yolo-tutorial\\cv-yolo-tutorial\\Dataset-Cloud\\dataset_uas_v2\\data.yaml', 'epochs': 100, 'imgsz': 960, 'batch': 8, 'patience': 30, 'workers': 2, 'seed': 0, 'project': 'runs_uas_local', 'name': 'E4_v2_s960_aug_seed0', 'device': 0, 'hsv_v': 0.6, 'degrees': 5.0, 'scale': 0.7, 'mixup': 0.1}
+New https://pypi.org/project/ultralytics/8.4.225 available  Update with 'pip install -U ultralytics'
+Ultralytics 8.4.215  Python-3.12.5 torch-2.14.1+cu126 CUDA:0 (NVIDIA GeForce RTX 3050 Laptop GPU, 4096MiB)
+[34m[1mengine\trainer: [0magnostic_nms=False, amp=True, angle=1.0, augment=False, auto_augment=randaugment, batch=8, bgr=0.0, box=7.5, cache=False, cfg=None, channels_last=None, classes=None, close_mosaic=10, cls=0.5, cls_pw=0.0, cls_remap=True, compile=False, conf=None, copy_paste=0.0, copy_paste_mode=flip, cos_lr=False, cutmix=0.0, data=C:\Users\ranto\Uni\Semester 5\Cloud Computing\cv-yolo-tutorial\cv-yolo-tutorial\Dataset-Cloud\dataset_uas_v2\data.yaml, degrees=5.0, deterministic=True, device=0, dfl=1.5, dgrad=0.5, dis=6.0, distill_model=None, dlam=1.0, dlog=1.0, dnn=False, dropout=0.0, dynamic=False, embed=None, epochs=100, erasing=0.4, exist_ok=False, fliplr=0.5, flipud=0.0, format=torchscript, fraction=1.0, freeze=None, hsv_h=0.015, hsv_s=0.7, hsv_v=0.6, imgsz=960, iou=None, kobj=1.0, line_width=None, lr0=0.01, lrf=0.01, mask_ratio=4, max_det=300, mixup=0.1, mode=train, model=yolo26s.pt, momentum=0.937, mosaic=1.0, multi_scale=0.0, name=E4_v2_s960_aug_seed0-2, nbs=64, nms=None, opset=None, optimize=False, optimizer=auto, overlap_mask=True, patience=30, perspective=0.0, plots=True, pose=12.0, pretrained=True, profile=False, project=runs_uas_local, quantize=None, rect=False, resume=False, retina_masks=False, rle=1.0, save=True, save_conf=False, save_crop=False, save_dir=C:\Users\ranto\Uni\Semester 5\Cloud Computing\cv-yolo-tutorial\cv-yolo-tutorial\runs\detect\runs_uas_local\E4_v2_s960_aug_seed0-2, save_frames=False, save_json=False, save_period=-1, save_txt=False, scale=0.7, seed=0, shear=0.0, show=False, show_boxes=True, show_conf=True, show_labels=True, simplify=True, single_cls=False, source=None, split=val, stream_buffer=False, task=detect, tile=False, time=None, tracker=tracktrack.yaml, translate=0.1, val=True, verbose=True, vid_stride=1, visualize=False, warmup_bias_lr=0.1, warmup_epochs=3.0, warmup_momentum=0.8, weight_decay=0.0005, workers=2, workspace=None
+Overriding model.yaml nc=80 with nc=2
+
+                   from  n    params  module                                       arguments                     
+  0                  -1  1       928  ultralytics.nn.modules.conv.Conv             [3, 32, 3, 2]                 
+  1                  -1  1     18560  ultralytics.nn.modules.conv.Conv             [32, 64, 3, 2]                
+  2                  -1  1     26080  ultralytics.nn.modules.block.C3k2            [64, 128, 1, False, 0.25]     
+  3                  -1  1    147712  ultralytics.nn.modules.conv.Conv             [128, 128, 3, 2]              
+  4                  -1  1    103360  ultralytics.nn.modules.block.C3k2            [128, 256, 1, False, 0.25]    
+  5                  -1  1    590336  ultralytics.nn.modules.conv.Conv             [256, 256, 3, 2]              
+  6                  -1  1    346112  ultralytics.nn.modules.block.C3k2            [256, 256, 1, True]           
+  7                  -1  1   1180672  ultralytics.nn.modules.conv.Conv             [256, 512, 3, 2]              
+  8                  -1  1   1380352  ultralytics.nn.modules.block.C3k2            [512, 512, 1, True]           
+  9                  -1  1    656896  ultralytics.nn.modules.block.SPPF            [512, 512, 5, 3, True]        
+ 10                  -1  1    990976  ultralytics.nn.modules.block.C2PSA           [512, 512, 1]                 
+ 11                  -1  1         0  torch.nn.modules.upsampling.Upsample         [None, 2, 'nearest']          
+ 12             [-1, 6]  1         0  ultralytics.nn.modules.conv.Concat           [1]                           
+ 13                  -1  1    477184  ultralytics.nn.modules.block.C3k2            [768, 256, 1, True]           
+ 14                  -1  1         0  torch.nn.modules.upsampling.Upsample         [None, 2, 'nearest']          
+ 15             [-1, 4]  1         0  ultralytics.nn.modules.conv.Concat           [1]                           
+ 16                  -1  1    136192  ultralytics.nn.modules.block.C3k2            [512, 128, 1, True]           
+ 17                  -1  1    147712  ultralytics.nn.modules.conv.Conv             [128, 128, 3, 2]              
+ 18            [-1, 13]  1         0  ultralytics.nn.modules.conv.Concat           [1]                           
+ 19                  -1  1    378880  ultralytics.nn.modules.block.C3k2            [384, 256, 1, True]           
+ 20                  -1  1    590336  ultralytics.nn.modules.conv.Conv             [256, 256, 3, 2]              
+ 21            [-1, 10]  1         0  ultralytics.nn.modules.conv.Concat           [1]                           
+ 22                  -1  1   1843712  ultralytics.nn.modules.block.C3k2            [768, 512, 1, True, 0.5, True]
+ 23        [16, 19, 22]  1    933412  ultralytics.nn.modules.head.Detect           [2, 1, True, [128, 256, 512]] 
+YOLO26s summary: 260 layers, 9,949,412 parameters, 9,949,412 gradients, 22.7 GFLOPs
+
+Transferred 696/708 items from pretrained weights
+[34m[1mAMP: [0mrunning Automatic Mixed Precision (AMP) checks...
+[34m[1mAMP: [0mchecks passed 
+[34m[1mtrain: [0mFast image access  (ping: 0.2±0.0 ms, read: 385.2±254.1 MB/s, size: 595.1 KB)
+
+[K[34m[1mtrain: [0mScanning C:\Users\ranto\Uni\Semester 5\Cloud Computing\cv-yolo-tutorial\cv-yolo-tutorial\Dataset-Cloud\dataset_uas_v2\labels\train.cache... 797 images, 0 backgrounds, 0 corrupt: 100% ━━━━━━━━━━━━ 797/797  0.0s
+[34m[1mval: [0mFast image access  (ping: 0.2±0.0 ms, read: 547.5±263.7 MB/s, size: 606.0 KB)
+
+[K[34m[1mval: [0mScanning C:\Users\ranto\Uni\Semester 5\Cloud Computing\cv-yolo-tutorial\cv-yolo-tutorial\Dataset-Cloud\dataset_uas_v2\labels\val.cache... 202 images, 1 backgrounds, 0 corrupt: 100% ━━━━━━━━━━━━ 202/202  0.0s
+[34m[1moptimizer:[0m 'optimizer=auto' found, ignoring 'lr0=0.01' and determining best 'optimizer' and 'lr0' automatically... 
+[34m[1moptimizer:[0m AdamW(lr=0.001667, momentum=0.9) with parameter groups 114 weight(decay=0.0), 126 weight(decay=0.0005), 126 bias(decay=0.0)
+Plotting labels to C:\Users\ranto\Uni\Semester 5\Cloud Computing\cv-yolo-tutorial\cv-yolo-tutorial\runs\detect\runs_uas_local\E4_v2_s960_aug_seed0-2\labels.jpg... 
+Using 797 train, 202 val images for fraction=1.0 at imgsz=960
+Using 2 dataloader workers
+Logging results to [1mC:\Users\ranto\Uni\Semester 5\Cloud Computing\cv-yolo-tutorial\cv-yolo-tutorial\runs\detect\runs_uas_local\E4_v2_s960_aug_seed0-2[0m
+Starting training for 100 epochs...
+
+[K: 0% ──────────── 0/100  0.0s
+python.exe : Traceback (most recent call last):
+At line:1 char:392
++ ... yaml).Path; & .\.venv-train\Scripts\python.exe 07_training/train.py - ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Traceback (most recent call last)::String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  File "<string>", line 1, in <module>
+  File "C:\Users\ranto\AppData\Local\Programs\Python\Python312\Lib\multiprocessing\spawn.py", line 122, in spawn_main
+    exitcode = _main(fd, parent_sentinel)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ranto\AppData\Local\Programs\Python\Python312\Lib\multiprocessing\spawn.py", line 131, in _main
+    prepare(preparation_data)
+  File "C:\Users\ranto\AppData\Local\Programs\Python\Python312\Lib\multiprocessing\spawn.py", line 246, in prepare
+    _fixup_main_from_path(data['init_main_from_path'])
+  File "C:\Users\ranto\AppData\Local\Programs\Python\Python312\Lib\multiprocessing\spawn.py", line 297, in _fixup_main_
+from_path
+    main_content = runpy.run_path(main_path,
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<frozen runpy>", line 286, in run_path
+  File "<frozen runpy>", line 98, in _run_module_code
+  File "<frozen runpy>", line 88, in _run_code
+  File "C:\Users\ranto\Uni\Semester 5\Cloud Computing\cv-yolo-tutorial\cv-yolo-tutorial\07_training\train.py", line 77,
+ in <module>
+    model.train(**kwargs)
+  File "C:\Users\ranto\Uni\Semester 5\Cloud Computing\cv-yolo-tutorial\cv-yolo-tutorial\.venv-train\Lib\site-packages\u
+ltralytics\engine\model.py", line 899, in train
+    self.trainer.train()
+  File "C:\Users\ranto\Uni\Semester 5\Cloud Computing\cv-yolo-tutorial\cv-yolo-tutorial\.venv-train\Lib\site-packages\u
+ltralytics\engine\trainer.py", line 264, in train
+    self._do_train()
+  File "C:\Users\ranto\Uni\Semester 5\Cloud Computing\cv-yolo-tutorial\cv-yolo-tutorial\.venv-train\Lib\site-packages\u
+ltralytics\engine\trainer.py", line 522, in _do_train
+    for i, batch in pbar:
+                    ^^^^
+  File "C:\Users\ranto\Uni\Semester 5\Cloud Computing\cv-yolo-tutorial\cv-yolo-tutorial\.venv-train\Lib\site-packages\u
+ltralytics\utils\tqdm.py", line 379, in __iter__
+    for item in self.iterable:
+                ^^^^^^^^^^^^^
+  File "C:\Users\ranto\Uni\Semester 5\Cloud Computing\cv-yolo-tutorial\cv-yolo-tutorial\.venv-train\Lib\site-packages\u
+ltralytics\data\build.py", line 85, in __iter__
+    self.iterator = self._get_iterator()
+                    ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ranto\Uni\Semester 5\Cloud Computing\cv-yolo-tutorial\cv-yolo-tutorial\.venv-train\Lib\site-packages\t
+orch\utils\data\dataloader.py", line 438, in _get_iterator
+    return _MultiProcessingDataLoaderIter(self)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ranto\Uni\Semester 5\Cloud Computing\cv-yolo-tutorial\cv-yolo-tutorial\.venv-train\Lib\site-packages\t
+orch\utils\data\dataloader.py", line 1178, in __init__
+    w.start()
+  File "C:\Users\ranto\AppData\Local\Programs\Python\Python312\Lib\multiprocessing\process.py", line 121, in start
+    self._popen = self._Popen(self)
+                  ^^^^^^^^^^^^^^^^^
+  File "C:\Users\ranto\AppData\Local\Programs\Python\Python312\Lib\multiprocessing\context.py", line 224, in _Popen
+    return _default_context.get_context().Process._Popen(process_obj)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ranto\AppData\Local\Programs\Python\Python312\Lib\multiprocessing\context.py", line 337, in _Popen
+    return Popen(process_obj)
+           ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ranto\AppData\Local\Programs\Python\Python312\Lib\multiprocessing\popen_spawn_win32.py", line 46, in _
+_init__
+    prep_data = spawn.get_preparation_data(process_obj._name)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ranto\AppData\Local\Programs\Python\Python312\Lib\multiprocessing\spawn.py", line 164, in get_preparat
+ion_data
+    _check_not_importing_main()
+  File "C:\Users\ranto\AppData\Local\Programs\Python\Python312\Lib\multiprocessing\spawn.py", line 140, in _check_not_i
+mporting_main
+    raise RuntimeError('''
+RuntimeError: 
+        An attempt has been made to start a new process before the
+        current process has finished its bootstrapping phase.
+
+        This probably means that you are not using fork to start your
+        child processes and you have forgotten to use the proper idiom
+        in the main module:
+
+            if __name__ == '__main__':
+                freeze_support()
+                ...
+
+        The "freeze_support()" line can be omitted if the program
+        is not going to be frozen to produce an executable.
+
+        To fix this issue, refer to the "Safe importing of main module"
+        section in https://docs.python.org/3/library/multiprocessing.html
+        

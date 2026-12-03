@@ -1,0 +1,8 @@
+model,weights,imgsz,all_P,all_R,all_mAP50,all_mAP50-95,Helmet_P,Helmet_R,Helmet_mAP50,Helmet_mAP50-95,No-Helmet_P,No-Helmet_R,No-Helmet_mAP50,No-Helmet_mAP50-95,ms_pre,ms_inf,ms_post,ms_total,FPS,best_F1,best_F1_conf
+M0,"yolo26s.pt (COCO, no helmet classes)",960,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,,,,,,,
+M1,C:\Users\ranto\Uni\Semester 5\Cloud Computing\cv-yolo-tutorial\cv-yolo-tutorial\Dataset-Cloud\weights\M1_best.pt,640,0.7433,0.7051,0.7483,0.5078,0.7681,0.9045,0.9075,0.6717,0.7185,0.5056,0.5892,0.3439,1.4828,11.3027,2.6004,15.3860,64.9943,0.7126,0.2763
+M2,C:\Users\ranto\Uni\Semester 5\Cloud Computing\cv-yolo-tutorial\cv-yolo-tutorial\Dataset-Cloud\weights\E3_best.pt,960,0.8580,0.7876,0.8370,0.5669,0.8401,0.9077,0.9172,0.6778,0.8759,0.6675,0.7568,0.4561,5.8584,19.5377,2.7775,28.1735,35.4943,0.8157,0.3804
+M2_seed1,C:\Users\ranto\Uni\Semester 5\Cloud Computing\cv-yolo-tutorial\cv-yolo-tutorial\runs_uas_local\E3_v2_s960_seed1\weights\best.pt,960,0.8544,0.7800,0.8475,0.5734,0.8599,0.9114,0.9325,0.6987,0.8488,0.6486,0.7626,0.4481,2.9355,19.6662,2.8192,25.4209,39.3377,0.8117,0.4645
+M2-M1 (abs),,,0.1147,0.0825,0.0887,0.0592,0.0721,0.0031,0.0097,0.0061,0.1574,0.1618,0.1677,0.1122,,,,,,,
+M2-M1 (%),,,15.4351,11.6977,11.8490,11.6496,9.3811,0.3465,1.0669,0.9105,21.9068,32.0045,28.4569,32.6242,,,,,,,
+"M2 mean±diff (seed0,seed1)",,,0.8562±0.0018,0.7838±0.0038,0.8423±0.0053,0.5702±0.0032,0.8500±0.0099,0.9095±0.0018,0.9248±0.0076,0.6882±0.0104,0.8624±0.0135,0.6580±0.0094,0.7597±0.0029,0.4521±0.0040,,,,,,,

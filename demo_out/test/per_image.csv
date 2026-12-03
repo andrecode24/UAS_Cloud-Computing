@@ -1,0 +1,213 @@
+image,M0_detections,M0_classes,M2_Helmet,M2_No-Helmet,M0_ms,M2_ms,M0_correct,M0_wrong,M0_missed,M2_correct,M2_wrong,M2_missed,GT_boxes
+IMG_9005_jpg.rf.b627782a6934fcd0d6e6fc5465fb71ac.jpg,18,car;motorcycle;person;truck,8,3,289.0,56.0,0,0,13,10,1,3,13
+IMG_9006_jpg.rf.5dff69a2f706f8ed21c9654a0e784829.jpg,11,motorcycle;person;potted plant,1,5,64.9,62.1,0,0,6,4,2,2,6
+IMG_9007_jpg.rf.601e138c06b66e5ea9723a3d12546f5f.jpg,20,car;motorcycle;person,10,1,68.3,60.3,0,0,12,11,0,1,12
+IMG_9008_jpg.rf.37f6a9c0eedccfed0a5017d0fb26d285.jpg,19,car;motorcycle;person;truck,6,3,70.6,60.3,0,0,8,7,2,1,8
+IMG_9009_jpg.rf.30010d55493ce4dc546168d9bc128e6d.jpg,6,car;chair;motorcycle;person,2,1,65.5,62.7,0,0,3,1,2,2,3
+IMG_9010_jpg.rf.5eae220609e992b8730a0c8b397406d2.jpg,11,car;motorcycle;person,1,3,51.1,51.1,0,0,7,4,0,3,7
+IMG_9011_jpg.rf.a8602fec70dd46a7bc3a4ad3f22435f0.jpg,18,car;motorcycle;person,10,2,40.1,37.9,0,0,12,11,1,1,12
+IMG_9012_jpg.rf.7f4162eef8704d9fb0cf84d68dd84078.jpg,11,backpack;bench;car;motorcycle;person,2,2,39.8,38.8,0,0,6,3,1,3,6
+IMG_9013_jpg.rf.2a3ae82d7093f899be88614dfac64d51.jpg,2,person;truck,0,1,35.7,36.6,0,0,2,1,0,1,2
+IMG_9014_jpg.rf.0d54794e99148a54a73e9a0a6b0a0e88.jpg,14,car;motorcycle;person;potted plant,4,1,37.2,38.2,0,0,6,5,0,1,6
+IMG_9015_jpg.rf.3f7054a3239b60dc65b7eec4bb1a94a7.jpg,16,car;motorcycle;person,6,1,36.2,36.0,0,0,7,5,2,2,7
+IMG_9016_jpg.rf.7181de83554cf906eb63cfa014eb48a3.jpg,21,car;motorcycle;person;truck,9,2,51.0,41.5,0,0,12,11,0,1,12
+IMG_9017_jpg.rf.364ae01880432ee75cf22c79d96bc50b.jpg,23,car;motorcycle;person,10,1,53.1,43.6,0,0,11,11,0,0,11
+IMG_9018_jpg.rf.f0418376e84b3bb5c09a00dad8a929c4.jpg,9,car;chair;motorcycle;person,2,0,38.9,40.1,0,0,3,2,0,1,3
+IMG_9019_jpg.rf.aa989e4f4b9c83f1e251dbf2038f5de2.jpg,11,backpack;cell phone;chair;motorcycle;person,1,3,37.3,36.0,0,0,5,4,0,1,5
+IMG_9020_jpg.rf.46d39805c7ebf78ed99d408a39b4d261.jpg,12,car;motorcycle;person,4,1,39.1,34.7,0,0,6,4,1,2,6
+IMG_9021_jpg.rf.bdeb6a28502ac8f424d2d4aba0fe28a6.jpg,14,car;motorcycle;person;truck,5,3,40.9,38.3,0,0,5,4,4,1,5
+IMG_9022_jpg.rf.d66d9cda6907b936ce004e07f74dc5a1.jpg,14,car;motorcycle;person,7,1,38.4,48.0,0,0,7,7,1,0,7
+IMG_9023_jpg.rf.001b3fb971304e1731c5a558839d7dcd.jpg,10,motorcycle;person;truck,2,2,38.2,43.5,0,0,5,4,0,1,5
+IMG_9024_jpg.rf.0d2c70559d0b5d9743fdb013c91b576d.jpg,12,motorcycle;person,5,1,49.6,56.7,0,0,5,4,2,1,5
+IMG_9025_jpg.rf.3288790308cbd11b66f0ede69bec7e9e.jpg,12,car;motorcycle;person,5,1,51.4,58.6,0,0,6,6,0,0,6
+IMG_9026_jpg.rf.8bd4cb7fc60bf0f52f6f37549e34ef10.jpg,7,car;motorcycle;person,2,2,54.0,61.2,0,0,4,3,1,1,4
+IMG_9027_jpg.rf.136b4224e145d2e0c687f33707c39805.jpg,12,backpack;car;motorcycle;person,5,2,44.3,43.1,0,0,7,7,0,0,7
+IMG_9028_jpg.rf.8c03fe44bc496fd5c501db68440f1aed.jpg,7,backpack;car;motorcycle;person,2,1,45.1,48.9,0,0,3,3,0,0,3
+IMG_9029_jpg.rf.09b6fcf81306076e6ac98929b7ccf96d.jpg,17,car;motorcycle;person;truck,2,4,39.3,34.9,0,0,10,5,1,5,10
+IMG_9030_jpg.rf.e0a433df7f7765d71ddaf7595fa6ed2f.jpg,12,car;person;truck,6,3,42.7,40.7,0,0,11,8,1,3,11
+IMG_9031_jpg.rf.61f9ff56d948b2d5d0275aae10b57c4b.jpg,8,car;chair;motorcycle;person,2,2,39.4,50.7,0,0,4,4,0,0,4
+IMG_9032_jpg.rf.a80c29e4bbdc161305bbeef077d975ac.jpg,11,car;chair;handbag;motorcycle;person,0,3,40.9,39.1,0,0,3,2,1,1,3
+IMG_9033_jpg.rf.a46d06c4349a11e9f5c4b70fbde39bb5.jpg,7,car;motorcycle;person,2,1,37.7,36.1,0,0,3,3,0,0,3
+IMG_9034_jpg.rf.8178fc1e2cd40fb043c78c3014f12902.jpg,6,motorcycle;person,2,2,37.4,35.0,0,0,3,3,1,0,3
+IMG_9035_jpg.rf.e23a6a332b800a39befefd62c7422259.jpg,10,backpack;motorcycle;person;potted plant,2,2,38.6,47.0,0,0,4,4,0,0,4
+IMG_9036_jpg.rf.fb1e878a059984bef34b911d57a9f478.jpg,10,backpack;motorcycle;person,3,1,34.3,37.6,0,0,4,4,0,0,4
+IMG_9037_jpg.rf.ab4cca2eabd690ea40528296fbc40153.jpg,9,backpack;car;motorcycle;person,2,1,42.1,36.3,0,0,5,3,0,2,5
+IMG_9038_jpg.rf.56f82da5b126208badcef5407af7a045.jpg,11,motorcycle;person,5,1,54.3,50.7,0,0,7,6,0,1,7
+IMG_9039_jpg.rf.c5816549fbdde43ce6bfeb4c37481dae.jpg,14,car;motorcycle;person;truck,3,2,48.0,40.1,0,0,4,4,1,0,4
+IMG_9040_jpg.rf.d2f8aab4a8ffb440a7c4b290784ead3d.jpg,8,car;motorcycle;person,3,0,35.7,43.4,0,0,3,3,0,0,3
+IMG_9041_jpg.rf.9254a389514a8d4c0ebd8db532a656ed.jpg,7,car;motorcycle;person,2,1,52.3,46.6,0,0,4,3,0,1,4
+IMG_9042_jpg.rf.c28785f53b46f67f0a30f7e8442c50ff.jpg,10,motorcycle;person,2,3,41.4,44.4,0,0,5,3,2,2,5
+IMG_9044_jpg.rf.b43866171ab14bbc7622097ea9863dff.jpg,11,backpack;car;motorcycle;person,4,2,37.7,47.4,0,0,7,6,0,1,7
+IMG_9045_jpg.rf.8ce96919f1c8f11723211e68f01883a0.jpg,11,car;motorcycle;person,2,2,40.2,47.2,0,0,4,4,0,0,4
+IMG_9046_jpg.rf.2e5c5474d257e1a3f006dc2f3fa8f753.jpg,14,backpack;car;chair;motorcycle;person,4,0,59.6,51.2,0,0,7,4,0,3,7
+IMG_9047_jpg.rf.7bd5c681a1b39cda202999494bd2e144.jpg,7,car;motorcycle;person,0,1,41.3,40.0,0,0,1,1,0,0,1
+IMG_9048_jpg.rf.03e54f41ad6b424e52cb721da8bbf26e.jpg,11,car;motorcycle;person,5,1,41.0,36.9,0,0,6,5,1,1,6
+IMG_9049_jpg.rf.cc05b5aa356944a6643a8f0e063324ac.jpg,9,handbag;motorcycle;person,4,1,37.9,39.1,0,0,5,4,1,1,5
+IMG_9050_jpg.rf.bf4627ffa04338d15f6746b33c36f70c.jpg,5,car;motorcycle;person;truck,0,2,40.6,44.5,0,0,2,2,0,0,2
+IMG_9051_jpg.rf.4ee293549b7358ff558606760e234ee0.jpg,15,car;motorcycle;person;truck,5,2,53.3,44.3,0,0,6,6,1,0,6
+IMG_9052_jpg.rf.500b54be8f0b158a63dfd8f1403a8b2b.jpg,13,car;motorcycle;person;truck,3,3,39.6,37.8,0,0,6,5,1,1,6
+IMG_9053_jpg.rf.3105b249eb458ccf95d6dfb84cf4da57.jpg,5,chair;motorcycle;person,0,2,39.5,37.1,0,0,2,2,0,0,2
+IMG_9054_jpg.rf.ffc3b6ad9bf4daaca732d78e2506127e.jpg,11,backpack;car;chair;handbag;motorcycle;person,3,1,39.9,43.3,0,0,4,4,0,0,4
+IMG_9055_jpg.rf.7c818b21815a492d4c33b2d09c6af3f0.jpg,14,backpack;car;motorcycle;person;truck,3,1,56.3,37.1,0,0,5,3,1,2,5
+IMG_9056_jpg.rf.223cb16b37883ac6982e552eaea458a8.jpg,6,bicycle;car;motorcycle;person;truck,0,2,43.8,41.0,0,0,2,2,0,0,2
+IMG_9057_jpg.rf.34ea9010bd7c04a48090013b48e8ca8c.jpg,10,backpack;car;chair;motorcycle;person,4,0,37.6,40.7,0,0,5,3,1,2,5
+IMG_9058_jpg.rf.d4b3f2cf753979ae5ac394dd7a3077c3.jpg,9,backpack;motorcycle;person,3,1,39.1,38.6,0,0,4,3,1,1,4
+IMG_9059_jpg.rf.6ddc69dee74064cf953ba4e85117647b.jpg,10,car;motorcycle;person,4,1,36.4,35.7,0,0,6,5,0,1,6
+IMG_9060_jpg.rf.408621e7f5d470bd9052b875e1fcb3d6.jpg,20,car;handbag;motorcycle;person;truck,2,3,39.5,37.8,0,0,5,4,1,1,5
+IMG_9061_jpg.rf.205dd387ffcb13bd4bddfa09be46e55d.jpg,7,car;motorcycle;person,1,2,45.1,41.7,0,0,3,3,0,0,3
+IMG_9062_jpg.rf.25885bc07c4a5576b2ff4426ccbefa84.jpg,9,car;motorcycle;person;truck,2,3,46.3,49.9,0,0,5,4,1,1,5
+IMG_9063_jpg.rf.19078617dbf3759266a69fc06d419ea0.jpg,11,car;motorcycle;person;truck,3,1,45.9,41.1,0,0,4,2,2,2,4
+IMG_9064_jpg.rf.10ae061a80b30adf8581b526f396f9f5.jpg,11,backpack;car;motorcycle;person;potted plant;truck,2,1,36.3,38.2,0,0,3,2,1,1,3
+IMG_9065_jpg.rf.8762a9c3be9aa289b8014bb8b22b10ca.jpg,17,car;motorcycle;person;truck,7,1,38.6,35.4,0,0,10,7,1,3,10
+IMG_9066_jpg.rf.f32b7e18650a53ce9dc07b3987e00ed9.jpg,22,car;motorcycle;person;truck,8,4,34.6,35.5,0,0,11,9,3,2,11
+IMG_9067_jpg.rf.a7c77c8f597f3500d92d0711024982c2.jpg,4,bus;person,1,2,39.6,39.1,0,0,3,3,0,0,3
+IMG_9068_jpg.rf.f038e48732ed07f3e9c606ccc5fc015b.jpg,9,backpack;motorcycle;person,6,1,39.2,34.7,0,0,7,7,0,0,7
+IMG_9069_jpg.rf.80b453659e7f6b1a90a28e7d9534a38a.jpg,10,car;motorcycle;person,3,2,37.7,40.5,0,0,5,5,0,0,5
+IMG_9070_jpg.rf.dedff67d70c0b97ff7a3098666283ce0.jpg,7,car;chair;motorcycle;person;truck,0,2,40.4,41.7,0,0,2,2,0,0,2
+IMG_9071_jpg.rf.9e66891f14ee71fc5d0d35a95002fc15.jpg,10,bicycle;car;motorcycle;person,1,3,42.0,43.9,0,0,4,3,1,1,4
+IMG_9072_jpg.rf.9ac270c41f771a21fc58a4e89979f4f3.jpg,7,motorcycle;person,2,2,46.6,37.2,0,0,4,3,1,1,4
+IMG_9073_jpg.rf.9f3f1e230bc1209fc85e7a929ca2c9e2.jpg,3,chair;person;truck,0,0,38.4,36.3,0,0,1,0,0,1,1
+IMG_9074_jpg.rf.931829a86d4b6ca548f2821344182094.jpg,8,backpack;car;motorcycle;person,2,1,34.4,37.7,0,0,5,3,0,2,5
+IMG_9075_jpg.rf.a1beee693b3fc7e26e06b14dc7b38936.jpg,19,car;handbag;motorcycle;person,4,2,37.8,39.4,0,0,6,6,0,0,6
+IMG_9076_jpg.rf.558494013d13579d72293546740329eb.jpg,14,car;motorcycle;person;truck,4,2,36.7,34.2,0,0,9,4,2,5,9
+IMG_9077_jpg.rf.061ea4a7732e81da44d1f8de4135b04f.jpg,3,motorcycle;person,0,1,36.1,37.1,0,0,1,1,0,0,1
+IMG_9078_jpg.rf.248d7aaf99b1e3fc944d536f36991887.jpg,7,car;motorcycle;person,3,0,38.7,33.3,0,0,3,2,1,1,3
+IMG_9079_jpg.rf.fb9e0bc0bfa7ce99d8cc5872c94132cd.jpg,7,chair;motorcycle;person,0,2,37.7,41.6,0,0,3,2,0,1,3
+IMG_9080_jpg.rf.162d4b7476ba6cca29a1a8324db54b7a.jpg,22,car;handbag;motorcycle;person,5,4,54.0,47.8,0,0,10,7,2,3,10
+IMG_9081_jpg.rf.b57fc6cc3c046b0efe48c4f80daf1431.jpg,7,car;motorcycle;person,0,5,45.3,35.5,0,0,5,4,1,1,5
+IMG_9082_jpg.rf.36446ee8cd0cf78cc26b6f1e48ad424a.jpg,14,car;handbag;motorcycle;person,2,6,38.4,39.8,0,0,10,8,0,2,10
+IMG_9084_jpg.rf.fba8e3aee9da7a73df0148af746e9d40.jpg,12,car;motorcycle;person;truck,2,4,36.9,45.3,0,0,5,4,2,1,5
+IMG_9085_jpg.rf.343361d05af166c95f087a57fac07c09.jpg,6,motorcycle;person,1,1,37.5,37.4,0,0,2,2,0,0,2
+IMG_9086_jpg.rf.d67c80327574cfe7ef71a49cd9cb36f9.jpg,11,car;motorcycle;person,5,0,40.2,42.7,0,0,5,3,2,2,5
+IMG_9087_jpg.rf.14492f4911134262d615bcfdc3e7ccee.jpg,7,car;motorcycle;person,3,1,48.3,54.0,0,0,3,3,1,0,3
+IMG_9088_jpg.rf.1ae4b6349e8da8fb8d6ae1df998bd8df.jpg,9,car;motorcycle;person;truck,4,1,45.1,49.3,0,0,6,4,1,2,6
+IMG_9089_jpg.rf.ad6bd3e5c754a0f5a843800a89247398.jpg,6,chair;motorcycle;person;truck,1,1,35.4,35.6,0,0,2,2,0,0,2
+IMG_9090_jpg.rf.7811a183b0dc78bd08a2b2b4ca07a562.jpg,7,car;chair;motorcycle;person,2,2,42.1,51.6,0,0,4,4,0,0,4
+IMG_9091_jpg.rf.f981be085681b1973a55a880afe5d92f.jpg,15,car;motorcycle;person;truck,5,4,47.0,39.4,0,0,10,9,0,1,10
+IMG_9092_jpg.rf.d8c4f6db7a65039a8597c5c169961883.jpg,11,backpack;bench;car;motorcycle;person;potted plant,2,2,41.8,46.8,0,0,4,3,1,1,4
+IMG_9093_jpg.rf.ed49258a4c8d6c71b6fffb4ee009fcfd.jpg,12,motorcycle;person;potted plant;truck,4,3,39.1,34.8,0,0,6,5,2,1,6
+IMG_9094_jpg.rf.1460cd03328d0c77f7b4b801b9cbad95.jpg,9,car;chair;motorcycle;person,2,1,36.2,34.0,0,0,4,3,0,1,4
+IMG_9095_jpg.rf.149d8e78820ca72c33c977b48af54e4e.jpg,11,car;motorcycle;person;truck,3,1,37.9,41.2,0,0,5,4,0,1,5
+IMG_9096_jpg.rf.df63e975eed485421dc77f947c2e27a7.jpg,7,car;motorcycle;person;potted plant,1,2,35.9,36.2,0,0,3,2,1,1,3
+IMG_9097_jpg.rf.5a6ee725a3a48348fbeb162582ddb9af.jpg,8,motorcycle;person,1,3,36.6,37.4,0,0,4,3,1,1,4
+IMG_9098_jpg.rf.cfeb1805e55bd59cc137d8119f9fdf54.jpg,7,backpack;motorcycle;person;potted plant,1,2,38.7,39.6,0,0,3,3,0,0,3
+IMG_9099_jpg.rf.1c5b772bd7f4f580215d922c2fc6d980.jpg,16,car;motorcycle;person,2,4,50.0,45.8,0,0,6,5,1,1,6
+IMG_9100_jpg.rf.838befa05d8649ced4cc0f49da9d33dc.jpg,7,motorcycle;person,2,2,38.9,40.4,0,0,5,3,1,2,5
+IMG_9101_jpg.rf.e8aab1da1188010625a4619e138fc0e7.jpg,6,car;motorcycle;person,0,2,41.3,39.5,0,0,2,2,0,0,2
+IMG_9102_jpg.rf.dbc25e7aa65c94ccd7d2de68397bf165.jpg,7,car;motorcycle;person;potted plant,1,2,33.9,34.3,0,0,3,3,0,0,3
+IMG_9103_jpg.rf.6cc00ce0da5461795069e5aeb8f91464.jpg,9,bench;car;motorcycle;person;potted plant,2,0,36.4,36.8,0,0,4,1,1,3,4
+IMG_9104_jpg.rf.cbc1d34137212185775354d16bbde2be.jpg,6,car;motorcycle;person,2,2,39.0,42.9,0,0,3,3,1,0,3
+IMG_9139_jpg.rf.46670fd9580814eb86602483b705a250.jpg,11,car;motorcycle;person,2,4,45.1,57.3,0,0,5,5,1,0,5
+IMG_9140_jpg.rf.4d14798267a60dfbc9c12d6c2e46829d.jpg,5,car;handbag;person;truck,0,1,37.0,41.1,0,0,1,1,0,0,1
+IMG_9141_jpg.rf.1a0990c82f9b1dc82d9891a6e31e5167.jpg,8,bench;car;handbag;motorcycle;person;potted plant,0,1,37.9,50.7,0,0,3,0,1,3,3
+IMG_9142_jpg.rf.bb1b6f6bbe2537c351e8168a0764cef4.jpg,8,car;handbag;motorcycle;person;potted plant,1,1,49.1,37.6,0,0,2,2,0,0,2
+IMG_9143_jpg.rf.984d1ca6c68da13b7a9dfa22f02c0f05.jpg,5,car;motorcycle;person,3,0,46.8,38.2,0,0,3,1,2,2,3
+IMG_9144_jpg.rf.e68e8e4615360f02078392807259838a.jpg,6,car;handbag;person;potted plant,1,1,44.0,38.8,0,0,2,2,0,0,2
+IMG_9145_jpg.rf.a95fccf0732de6d97d0861c0d8c26d95.jpg,5,car;motorcycle;person,1,1,56.9,38.0,0,0,2,2,0,0,2
+IMG_9146_jpg.rf.9311fb20b087b776ea417e6de6cc0c40.jpg,7,car;motorcycle;person,2,1,48.0,33.1,0,0,3,2,1,1,3
+IMG_9147_jpg.rf.318f211b981e951f3cb7404e096484e5.jpg,6,bench;motorcycle;person;potted plant,1,2,37.5,36.0,0,0,4,3,0,1,4
+IMG_9148_jpg.rf.8a2cecee6afdfe1269dedd7534bae669.jpg,4,car;motorcycle;person,0,2,38.0,41.7,0,0,2,2,0,0,2
+IMG_9149_jpg.rf.703915d01de52b546e9b0017b4bb4b25.jpg,4,car;person;truck,2,1,36.0,34.3,0,0,2,2,1,0,2
+IMG_9150_jpg.rf.140e7fb7747fe2b51a76815e8af66897.jpg,9,car;motorcycle;person;truck,1,2,35.6,35.8,0,0,3,2,1,1,3
+IMG_9151_jpg.rf.26b70e9209d5289334c90388af997baf.jpg,5,car;motorcycle;person,0,3,37.7,39.0,0,0,4,3,0,1,4
+IMG_9152_jpg.rf.cecdb7c7abd2b06453cd559f84f68dd3.jpg,6,car;motorcycle;person,1,2,36.5,34.0,0,0,4,3,0,1,4
+IMG_9153_jpg.rf.07d2d298b906763ca7c94dd511b30c17.jpg,12,backpack;car;motorcycle;person,0,4,35.6,32.8,0,0,5,2,2,3,5
+IMG_9154_jpg.rf.96bd0705871901c6b8c5c85bf6290da6.jpg,16,car;motorcycle;person,4,2,35.9,42.8,0,0,6,4,2,2,6
+IMG_9155_jpg.rf.f9703290b0df8b2341b32736871df04a.jpg,7,car;chair;motorcycle;person,1,2,38.4,35.9,0,0,3,2,1,1,3
+IMG_9156_jpg.rf.de5f8cafe8da12f64420df21c6af88df.jpg,8,car;motorcycle;person;potted plant,2,2,36.7,37.5,0,0,4,3,1,1,4
+IMG_9157_jpg.rf.fb21ccdbb7347904442a9eadf0c7c2a7.jpg,7,backpack;car;person,1,4,34.9,35.2,0,0,4,4,1,0,4
+IMG_9158_jpg.rf.dd3a955284f30b47ddb8483ec72d1380.jpg,4,car;person;truck,0,1,38.8,36.3,0,0,1,1,0,0,1
+IMG_9159_jpg.rf.a425370a8c04f5deb4f611b61b10a8f1.jpg,4,person;truck,0,3,34.9,32.5,0,0,3,3,0,0,3
+IMG_9161_jpg.rf.0565fa67a4d03c76c774d779b998eedc.jpg,8,backpack;car;motorcycle;person,1,0,35.2,35.2,0,0,3,1,0,2,3
+IMG_9162_jpg.rf.27c06d44e335862808f9e4366c3c1f7d.jpg,7,car;motorcycle;person,3,0,34.1,36.6,0,0,3,1,2,2,3
+IMG_9163_jpg.rf.999a0a09ccb5ec7e64fdfaf030ce2ebe.jpg,8,car;handbag;motorcycle;person,1,1,40.4,34.1,0,0,2,1,1,1,2
+IMG_9164_jpg.rf.49f1d058faf62b3b676c2e527a6356c3.jpg,6,backpack;car;motorcycle;person,2,0,35.8,36.1,0,0,2,2,0,0,2
+IMG_9165_jpg.rf.402bac3419747c490850aa87fb356d64.jpg,11,car;motorcycle;person,5,1,37.0,39.8,0,0,5,4,2,1,5
+IMG_9166_jpg.rf.52a1e972a103561cf277874c17a15f7e.jpg,14,bicycle;car;motorcycle;person;truck,4,2,42.6,34.7,0,0,6,6,0,0,6
+IMG_9167_jpg.rf.32bba3e7ad3598591c163f54d204d87f.jpg,7,backpack;car;motorcycle;person,1,1,34.3,35.3,0,0,3,2,0,1,3
+IMG_9168_jpg.rf.5d632662b6f2687aec868999a96cb2ca.jpg,11,handbag;motorcycle;person;truck,4,1,39.6,47.6,0,0,6,4,1,2,6
+IMG_9169_jpg.rf.5548221a08717496ffa13046bcd8faeb.jpg,13,motorcycle;person;truck,5,1,35.6,35.9,0,0,7,5,1,2,7
+IMG_9170_jpg.rf.686111af6ef7d7c2c45de921e7b7e828.jpg,16,motorcycle;person;truck,3,3,39.7,41.3,0,0,9,6,0,3,9
+IMG_9171_jpg.rf.0658253b2c8a52a5540a27c32b92a734.jpg,8,backpack;motorcycle;person,3,2,38.3,34.9,0,0,5,5,0,0,5
+IMG_9172_jpg.rf.d328658fab1d7aa9b051d64f71312520.jpg,6,car;handbag;motorcycle;person;truck,2,2,33.0,44.3,0,0,2,1,3,1,2
+IMG_9173_jpg.rf.67fa33bab4994e76be06ce6d5119aeeb.jpg,9,backpack;car;motorcycle;person;truck,2,1,40.4,38.5,0,0,5,3,0,2,5
+IMG_9174_jpg.rf.ceee1da492883cda101f1e025b81bda3.jpg,7,car;motorcycle;person,1,1,41.7,33.4,0,0,2,2,0,0,2
+IMG_9175_jpg.rf.0780fcb56bbef50b4e83c6f26969c27d.jpg,10,bottle;motorcycle;person;truck,0,4,35.5,44.3,0,0,3,3,1,0,3
+IMG_9176_jpg.rf.c56bb5aad1e119a16a952f99668cd685.jpg,10,motorcycle;person;truck,1,5,38.8,36.9,0,0,7,6,0,1,7
+IMG_9177_jpg.rf.95d21f133ffe10737fd9e9f4591b7dff.jpg,15,car;motorcycle;person;potted plant;truck,3,2,35.1,34.2,0,0,3,3,2,0,3
+IMG_9178_jpg.rf.9248c0100a71b1f38cfcc949e4dc430e.jpg,3,person,0,0,165.0,43.4,0,0,5,0,0,5,5
+IMG_9179_jpg.rf.925525819dcdda15346f81e1b9d6fefd.jpg,9,car;motorcycle;person;truck,3,0,36.7,38.7,0,0,4,2,1,2,4
+IMG_9180_jpg.rf.26ebf2fac5aff820666feebe5306c6aa.jpg,8,car;motorcycle;person;truck,5,0,42.9,44.3,0,0,5,5,0,0,5
+IMG_9181_jpg.rf.153833f24f59fed9f3afd43deb10284d.jpg,7,car;motorcycle;person,0,1,70.6,61.9,0,0,2,0,1,2,2
+IMG_9182_jpg.rf.fa136906df3aff6039af7106ad92f1fe.jpg,12,car;motorcycle;person,3,1,46.9,44.6,0,0,4,3,1,1,4
+IMG_9183_jpg.rf.23a25023a613ff09874588378840e941.jpg,12,car;motorcycle;person,4,3,40.0,34.2,0,0,8,7,0,1,8
+IMG_9184_jpg.rf.2818e05227da682511fb5140121d9c72.jpg,10,car;motorcycle;person,1,4,46.6,38.2,0,0,6,5,0,1,6
+IMG_9185_jpg.rf.88b832fada38870ae8ca914aa6227b02.jpg,5,car;motorcycle;person;truck,0,1,36.2,33.2,0,0,1,1,0,0,1
+IMG_9186_jpg.rf.eaba3b6de05a288ebfdbda143ea84a1d.jpg,7,backpack;car;motorcycle;person,1,0,33.7,33.5,0,0,2,1,0,1,2
+IMG_9187_jpg.rf.231e936b35da5e286c41fd6a35cd912c.jpg,6,bottle;motorcycle;person;refrigerator,0,1,38.7,36.6,0,0,2,1,0,1,2
+IMG_9188_jpg.rf.6b2462a4fb5e89f2dfac3873908c59e5.jpg,6,car;handbag;motorcycle;person;truck,1,0,40.3,38.3,0,0,1,1,0,0,1
+IMG_9189_jpg.rf.a7922485554ca3bda0826dbe6b953343.jpg,5,car;motorcycle;person,0,1,36.1,34.3,0,0,2,1,0,1,2
+IMG_9190_jpg.rf.46cde6f4d707e5ac52ac99e25628fad4.jpg,4,person;truck,1,0,36.6,43.8,0,0,2,1,0,1,2
+IMG_9191_jpg.rf.500a76af1d24f81767bd61915bacbe16.jpg,3,motorcycle;person,1,0,44.8,39.2,0,0,2,1,0,1,2
+IMG_9192_jpg.rf.8b9a137749896d0e9ab26e5827b72b15.jpg,9,motorcycle;person,2,2,39.0,36.1,0,0,5,4,0,1,5
+IMG_9193_jpg.rf.bceba9ea500f07bf7ba8ec33ffec6223.jpg,12,bottle;motorcycle;person,3,5,38.6,37.2,0,0,8,8,0,0,8
+IMG_9194_jpg.rf.edb1a0c4d805a651e04c80a974710fae.jpg,3,motorcycle;person,1,0,43.7,42.0,0,0,1,1,0,0,1
+IMG_9196_jpg.rf.66590549a80734703a3d609cf5233024.jpg,5,car;motorcycle;person,2,0,38.8,38.9,0,0,2,2,0,0,2
+IMG_9197_jpg.rf.7c5fc08f303d099390169bb54c9181ba.jpg,9,chair;motorcycle;person;truck,1,2,52.9,38.4,0,0,3,3,0,0,3
+IMG_9198_jpg.rf.4e048e5dd1ec2e7f67f92935ed27b81d.jpg,10,car;motorcycle;person,3,2,36.6,37.8,0,0,5,5,0,0,5
+IMG_9199_jpg.rf.feadbab6830b0e6e6cd920f731aafba1.jpg,6,car;motorcycle;person,3,0,37.7,52.5,0,0,3,2,1,1,3
+IMG_9200_jpg.rf.a029ee6195449d6d212960222cf735e9.jpg,4,motorcycle;person;truck,1,0,37.4,39.5,0,0,2,1,0,1,2
+IMG_9201_jpg.rf.da45e2680775ab5dc9310899863b58c7.jpg,2,car;motorcycle,0,0,41.1,33.4,0,0,1,0,0,1,1
+IMG_9202_jpg.rf.b582bcf50dc6b3070ead43b10bedf095.jpg,8,bottle;motorcycle;person,3,2,36.7,36.0,0,0,5,5,0,0,5
+IMG_9203_jpg.rf.7cde779d8549eab58f78325c13e3c835.jpg,6,motorcycle;person,1,0,35.4,34.1,0,0,2,1,0,1,2
+IMG_9204_jpg.rf.4166effcc2474104889bd27185410d0d.jpg,6,car;motorcycle;person;truck,0,1,34.7,35.2,0,0,1,1,0,0,1
+IMG_9205_jpg.rf.427f44d3883b0aa13ce7a99db9c70a7b.jpg,3,motorcycle;person;truck,1,0,36.0,39.2,0,0,1,1,0,0,1
+IMG_9206_jpg.rf.129075b36942c037e41739363cbf589b.jpg,11,car;motorcycle;person;truck,3,1,39.2,41.3,0,0,4,0,4,4,4
+IMG_9207_jpg.rf.05b2cb4d84396186c8fe7050db4791dd.jpg,11,car;motorcycle;person;truck,4,0,36.6,51.3,0,0,5,4,0,1,5
+IMG_9208_jpg.rf.f613dd615dccff914703bc0d62a01c6a.jpg,2,person,2,0,36.8,36.0,0,0,2,2,0,0,2
+IMG_9210_jpg.rf.ea362301db21ddc0f59cc250e75d929d.jpg,4,car;motorcycle;person;truck,1,0,37.4,38.6,0,0,1,1,0,0,1
+IMG_9211_jpg.rf.aa7804cb213f6eb1d5aa68d7f456da72.jpg,8,motorcycle;person,1,2,36.5,36.5,0,0,3,3,0,0,3
+IMG_9212_jpg.rf.40963e2c597082a8c360ef235c2fa38b.jpg,8,backpack;handbag;motorcycle;person;truck,1,2,37.2,38.3,0,0,3,3,0,0,3
+IMG_9213_jpg.rf.bedd0153eb7ff217510ecd151eff94c6.jpg,9,bottle;motorcycle;person,3,1,36.1,33.9,0,0,2,2,2,0,2
+IMG_9214_jpg.rf.15df0abb4bf77fd4dc23ad6ca0886a77.jpg,9,bottle;motorcycle;person,1,0,37.0,33.4,0,0,1,0,1,1,1
+IMG_9215_jpg.rf.0a2d4ac55ffd8e118749137fcee83a7a.jpg,10,bottle;motorcycle;person,2,1,34.4,33.3,0,0,5,3,0,2,5
+IMG_9216_jpg.rf.8278d048d82c0d139832790b152c048c.jpg,12,bottle;handbag;motorcycle;person,3,1,33.8,34.2,0,0,5,4,0,1,5
+IMG_9217_jpg.rf.89855aa2674c4f8d5e12a89b347bf5e2.jpg,9,motorcycle;person,5,0,36.4,36.2,0,0,6,5,0,1,6
+IMG_9218_jpg.rf.73e66cdbd81567818b70de715bc07db4.jpg,9,bottle;motorcycle;person,1,3,35.2,47.6,0,0,4,4,0,0,4
+IMG_9220_jpg.rf.758236a9fc14eefd21679d4b44c1fd96.jpg,3,motorcycle;person,1,0,43.2,40.7,0,0,1,1,0,0,1
+IMG_9221_jpg.rf.f172aade7e0770ad2df7bb34c56bffcf.jpg,4,motorcycle;person,2,1,36.2,37.5,0,0,3,3,0,0,3
+IMG_9222_jpg.rf.5d452550b9b62fb4d4f10ff75c2f2e78.jpg,5,motorcycle;person,2,0,37.2,39.8,0,0,2,2,0,0,2
+IMG_9223_jpg.rf.ce8b3cc28478c9d17ac0140c0165a823.jpg,9,car;motorcycle;person,4,0,37.1,42.0,0,0,6,4,0,2,6
+IMG_9224_jpg.rf.3994739ee84650c4e7843408fb6b3ab6.jpg,9,car;motorcycle;person,4,2,34.1,36.0,0,0,4,4,2,0,4
+IMG_9225_jpg.rf.d6874edb34dc85f2f4229796dff6276b.jpg,9,car;motorcycle;person;sports ball,1,4,34.0,39.0,0,0,5,4,1,1,5
+IMG_9226_jpg.rf.e2544982177a83eda47361d6f8674a87.jpg,6,person,0,5,35.9,37.9,0,0,5,5,0,0,5
+IMG_9227_jpg.rf.ef0699461e31fb514237acf2814519e6.jpg,7,motorcycle;person,1,1,48.6,34.8,0,0,3,2,0,1,3
+IMG_9229_jpg.rf.083eae4717967eb543bf03ab4dabb315.jpg,8,bottle;handbag;motorcycle;person,1,2,37.9,57.9,0,0,3,3,0,0,3
+IMG_9230_jpg.rf.66ad68ff7e9e2e82371633a8f745a51f.jpg,7,backpack;bottle;motorcycle;person,1,0,44.4,49.3,0,0,1,1,0,0,1
+IMG_9231_jpg.rf.0b14d496fe5e4049b04f8b754042e586.jpg,5,car;motorcycle;person,1,1,44.5,40.1,0,0,2,2,0,0,2
+IMG_9232_jpg.rf.ae0e19b5bb40273f065e227f3cfabdaa.jpg,10,backpack;bottle;motorcycle;person,2,0,39.0,41.6,0,0,2,2,0,0,2
+IMG_9233_jpg.rf.fc0af0a0938f398a580694858ec55007.jpg,6,motorcycle;person,2,1,42.0,38.9,0,0,4,2,1,2,4
+IMG_9234_jpg.rf.b6a6845fca4042ae6f25a38f6ef8c192.jpg,13,backpack;bottle;motorcycle;person,2,0,37.6,37.3,0,0,2,2,0,0,2
+IMG_9235_jpg.rf.57c0a37cf869d2f7c994c401a9892779.jpg,8,bottle;motorcycle;person,1,0,39.6,35.6,0,0,1,1,0,0,1
+IMG_9236_jpg.rf.841d31819a736b70b796dbcc7d71ba0e.jpg,7,motorcycle;person,5,1,36.9,37.6,0,0,5,5,1,0,5
+IMG_9237_jpg.rf.d3932d8ef1aa347f0f2687315b0d859a.jpg,3,motorcycle;person,1,0,37.1,34.5,0,0,1,1,0,0,1
+IMG_9238_jpg.rf.20d47718af66adc1e5abd6e9373cc71d.jpg,5,bottle;motorcycle;person,1,0,39.4,34.0,0,0,1,1,0,0,1
+IMG_9239_jpg.rf.85d89b30a090bf66eaa1ce71246855c6.jpg,3,backpack;motorcycle;person,0,0,35.7,46.2,0,0,1,0,0,1,1
+IMG_9240_jpg.rf.7046587acb350deffe0aaf8dbde661a9.jpg,6,motorcycle;person;potted plant,0,2,38.9,36.9,0,0,2,2,0,0,2
+IMG_9241_jpg.rf.dc32ca4e503f08536df0700145c43759.jpg,5,bicycle;motorcycle;person,1,1,64.4,44.1,0,0,2,1,1,1,2
+IMG_9242_jpg.rf.49e5fea2aad7d004908df297f2169c4b.jpg,7,bottle;car;motorcycle;person,1,0,82.5,59.4,0,0,2,1,0,1,2
+IMG_9243_jpg.rf.98d1b20d7da2aa982adf06d7f402a74f.jpg,7,car;motorcycle;person,2,0,57.5,64.6,0,0,2,2,0,0,2
+IMG_9244_jpg.rf.b62b25ff228fb2ae1a50f3cd6b09b393.jpg,4,motorcycle;person,1,0,62.3,73.0,0,0,1,1,0,0,1
+IMG_9245_jpg.rf.60757cd2d17f9915a89c1f30a885137d.jpg,5,motorcycle;person;truck,1,1,49.1,60.5,0,0,2,2,0,0,2
+IMG_9246_jpg.rf.b0d2f57754639728bf1f0d4aa8ad4258.jpg,4,motorcycle;person,1,0,62.6,68.5,0,0,1,1,0,0,1
+IMG_9247_jpg.rf.38e31a7db4238e6b64feef087fd52cec.jpg,2,person,1,1,55.6,53.9,0,0,2,2,0,0,2
+IMG_9248_jpg.rf.1125965ce6507d0317802dcddf72a9b5.jpg,5,motorcycle;person,1,1,67.1,63.9,0,0,2,2,0,0,2
+IMG_9249_jpg.rf.aeeecdb849c1b78d689798a8d0fd1ef9.jpg,8,car;motorcycle;person,3,2,51.9,52.3,0,0,4,4,1,0,4
+IMG_9250_jpg.rf.ca20b6f3336a67037d3de58a3c3e8586.jpg,7,bowl;motorcycle;person;potted plant,0,1,101.0,71.2,0,0,1,1,0,0,1
+IMG_9251_jpg.rf.c758c3cbccc245207ffc996fb3c919d5.jpg,3,motorcycle;person,2,0,84.6,122.8,0,0,1,1,1,0,1
+IMG_9253_jpg.rf.c718f58ebdb488f2d63f0a00a725d638.jpg,5,motorcycle;person,0,2,64.6,57.2,0,0,2,2,0,0,2
+IMG_9254_jpg.rf.e02cb6be54a51bad6ea3bf9b8c7765d6.jpg,5,motorcycle;person,1,2,51.1,49.0,0,0,3,2,1,1,3
+IMG_9255_jpg.rf.f4ac86b2df34106a585da24f115281da.jpg,4,bowl;motorcycle;person,0,1,54.6,43.9,0,0,2,1,0,1,2
+IMG_9256_jpg.rf.489a38a8bf88f383903bc12029ff6f67.jpg,6,backpack;motorcycle;person,1,0,55.0,37.6,0,0,2,1,0,1,2
+IMG_9257_jpg.rf.67b719b05ad0f6b3404ee0c8cfc8a28a.jpg,4,motorcycle;person,1,2,64.5,52.6,0,0,4,3,0,1,4
+IMG_9258_jpg.rf.d859112746f5163e8819407056ec546c.jpg,3,motorcycle;person,1,0,64.0,41.3,0,0,1,1,0,0,1

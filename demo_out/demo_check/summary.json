@@ -1,0 +1,100 @@
+{
+  "source": "Dataset-Cloud/demo_set/images",
+  "images": 30,
+  "device": "NVIDIA GeForce RTX 3050 Laptop GPU",
+  "conf_threshold": 0.38,
+  "conf_reason": "peak of M2's F1 curve on the test set (mean F1 0.816 at conf 0.38)",
+  "imgsz": 960,
+  "iou_match": 0.5,
+  "M0_weights": "yolo26s.pt",
+  "M2_weights": "Dataset-Cloud/weights/E3_best.pt",
+  "timing": {
+    "M0": {
+      "preprocess": 5.53,
+      "inference": 29.17,
+      "postprocess": 3.91,
+      "model_total_ms": 38.61,
+      "wall_ms_per_image": 39.37,
+      "fps": 25.4
+    },
+    "M2": {
+      "preprocess": 5.42,
+      "inference": 27.55,
+      "postprocess": 3.63,
+      "model_total_ms": 36.6,
+      "wall_ms_per_image": 37.22,
+      "fps": 26.9
+    }
+  },
+  "M0_coco_detections": {
+    "motorcycle": 77,
+    "person": 97,
+    "chair": 5,
+    "cell phone": 1,
+    "potted plant": 17,
+    "backpack": 9,
+    "car": 19,
+    "truck": 3,
+    "bench": 7,
+    "handbag": 3,
+    "suitcase": 1
+  },
+  "ground_truth_boxes": {
+    "Helmet": 59,
+    "No-Helmet": 43
+  },
+  "M0": {
+    "Helmet": {
+      "correct": 0,
+      "wrong": 0,
+      "missed": 59,
+      "P": 0.0,
+      "R": 0.0,
+      "F1": 0.0
+    },
+    "No-Helmet": {
+      "correct": 0,
+      "wrong": 0,
+      "missed": 43,
+      "P": 0.0,
+      "R": 0.0,
+      "F1": 0.0
+    },
+    "all": {
+      "correct": 0,
+      "wrong": 0,
+      "missed": 102,
+      "P": 0.0,
+      "R": 0.0,
+      "F1": 0.0,
+      "helmet_nohelmet_swaps": 0
+    }
+  },
+  "M2": {
+    "Helmet": {
+      "correct": 53,
+      "wrong": 14,
+      "missed": 6,
+      "P": 0.791,
+      "R": 0.898,
+      "F1": 0.841
+    },
+    "No-Helmet": {
+      "correct": 25,
+      "wrong": 6,
+      "missed": 18,
+      "P": 0.806,
+      "R": 0.581,
+      "F1": 0.676
+    },
+    "all": {
+      "correct": 78,
+      "wrong": 20,
+      "missed": 24,
+      "P": 0.796,
+      "R": 0.765,
+      "F1": 0.78,
+      "helmet_nohelmet_swaps": 7
+    }
+  }
+}

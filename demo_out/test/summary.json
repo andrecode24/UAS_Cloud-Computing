@@ -1,0 +1,105 @@
+{
+  "source": "Dataset-Cloud/test_set_v4",
+  "images": 212,
+  "device": "NVIDIA GeForce RTX 3050 Laptop GPU",
+  "conf_threshold": 0.38,
+  "conf_reason": "peak of M2's F1 curve on the test set (mean F1 0.816 at conf 0.38)",
+  "imgsz": 960,
+  "iou_match": 0.5,
+  "M0_weights": "yolo26s.pt",
+  "M2_weights": "Dataset-Cloud/weights/E3_best.pt",
+  "timing": {
+    "M0": {
+      "preprocess": 6.88,
+      "inference": 32.61,
+      "postprocess": 4.03,
+      "model_total_ms": 43.52,
+      "wall_ms_per_image": 44.46,
+      "fps": 22.5
+    },
+    "M2": {
+      "preprocess": 6.39,
+      "inference": 31.33,
+      "postprocess": 3.74,
+      "model_total_ms": 41.46,
+      "wall_ms_per_image": 42.14,
+      "fps": 23.7
+    }
+  },
+  "M0_coco_detections": {
+    "person": 830,
+    "motorcycle": 561,
+    "truck": 70,
+    "car": 239,
+    "potted plant": 20,
+    "chair": 28,
+    "backpack": 35,
+    "bench": 5,
+    "cell phone": 1,
+    "handbag": 19,
+    "bicycle": 4,
+    "bus": 1,
+    "bottle": 39,
+    "refrigerator": 1,
+    "sports ball": 2,
+    "bowl": 5
+  },
+  "ground_truth_boxes": {
+    "Helmet": 440,
+    "No-Helmet": 424
+  },
+  "M0": {
+    "Helmet": {
+      "correct": 0,
+      "wrong": 0,
+      "missed": 440,
+      "P": 0.0,
+      "R": 0.0,
+      "F1": 0.0
+    },
+    "No-Helmet": {
+      "correct": 0,
+      "wrong": 0,
+      "missed": 424,
+      "P": 0.0,
+      "R": 0.0,
+      "F1": 0.0
+    },
+    "all": {
+      "correct": 0,
+      "wrong": 0,
+      "missed": 864,
+      "P": 0.0,
+      "R": 0.0,
+      "F1": 0.0,
+      "helmet_nohelmet_swaps": 0
+    }
+  },
+  "M2": {
+    "Helmet": {
+      "correct": 398,
+      "wrong": 77,
+      "missed": 42,
+      "P": 0.838,
+      "R": 0.905,
+      "F1": 0.87
+    },
+    "No-Helmet": {
+      "correct": 283,
+      "wrong": 36,
+      "missed": 141,
+      "P": 0.887,
+      "R": 0.667,
+      "F1": 0.762
+    },
+    "all": {
+      "correct": 681,
+      "wrong": 113,
+      "missed": 183,
+      "P": 0.858,
+      "R": 0.788,
+      "F1": 0.821,
+      "helmet_nohelmet_swaps": 54
+    }
+  }
+}

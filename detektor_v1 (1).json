@@ -1,0 +1,27 @@
+{
+  "nama": "detektor_v1",
+  "tanggal": "2026-11-16",
+  "run_asal": "/content/proj/runs/baseline_s_640-2",
+  "ultralytics": "8.4.215",
+  "imgsz": 640,
+  "kelas": {
+    "0": "Helmet",
+    "1": "No-Helmet"
+  },
+  "metrik_test": {
+    "precision": 0.9527017273826495,
+    "recall": 0.9298269789188852,
+    "map50": 0.967062203000985,
+    "map50_95": 0.7200253460004065
+  },
+  "map50_95_per_kelas": {
+    "Helmet": 0.7733431677369529,
+    "No-Helmet": 0.66670752426386
+  },
+  "target": {
+    "precision": 0.8,
+    "recall": 0.8,
+    "map50": 0.85,
+    "map50_95": 0.6
+  }
+}

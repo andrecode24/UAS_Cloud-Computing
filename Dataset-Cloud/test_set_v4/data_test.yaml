@@ -1,0 +1,7 @@
+path: C:/Users/ranto/Uni/Semester 5/Cloud Computing/cv-yolo-tutorial/cv-yolo-tutorial/Dataset-Cloud/test_set_v4
+train: images
+val: images
+test: images
+names:
+  0: Helmet
+  1: No-Helmet
